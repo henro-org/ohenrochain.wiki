@@ -1,3 +1,5 @@
 [1. おへんろコインネットワークとは](https://github.com/henro-org/ohenrochain/wiki/1.-%E3%81%8A%E3%81%B8%E3%82%93%E3%82%8D%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%A8%E3%81%AF)
 
 [2. 我々がサポートしたい四国の魅力と問題点](https://github.com/henro-org/ohenrochain/wiki/2.-%E6%88%91%E3%80%85%E3%81%8C%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%9F%E3%81%84%E5%9B%9B%E5%9B%BD%E3%81%AE%E9%AD%85%E5%8A%9B%E3%81%A8%E5%95%8F%E9%A1%8C%E7%82%B9)
+
+[3. 四国をブロックチェーンでつなげたい](https://github.com/henro-org/ohenrochain/wiki/3.-%E5%9B%9B%E5%9B%BD%E3%82%92%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%81%A7%E3%81%A4%E3%81%AA%E3%81%92%E3%81%9F%E3%81%84)
