@@ -26,4 +26,4 @@
 
 ## 技術文書
 
-[おへんろコインQuick Start](https://github.com/henro-org/ohenrochain/wiki/%E3%81%8A%E9%81%8D%E8%B7%AF%E3%82%B3%E3%82%A4%E3%83%B3Quick-Start)
+[おへんろコインQuick Start](https://github.com/henro-org/ohenrochain/wiki/%E3%81%8A%E3%81%B8%E3%82%93%E3%82%8D%E3%82%B3%E3%82%A4%E3%83%B3Quick-Start)
