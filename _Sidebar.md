@@ -19,3 +19,5 @@
 [9. 私たちの組織の方針](https://github.com/henro-org/ohenrochain/wiki/9.-%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AE%E7%B5%84%E7%B9%94%E3%81%AE%E6%96%B9%E9%87%9D)
 
 [10. チームメンバー](https://github.com/henro-org/ohenrochain/wiki/10.-%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
+
+[11. 結論](https://github.com/henro-org/ohenrochain/wiki/11.-%E7%B5%90%E8%AB%96)
