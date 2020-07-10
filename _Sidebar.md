@@ -11,3 +11,5 @@
 [5. 四国経済の活性化のために](https://github.com/henro-org/ohenrochain/wiki/5.-%E5%9B%9B%E5%9B%BD%E7%B5%8C%E6%B8%88%E3%81%AE%E6%B4%BB%E6%80%A7%E5%8C%96%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB)
 
 [6. おへんろコインプロジェクトのブロックチェーン](https://github.com/henro-org/ohenrochain/wiki/6.-%E3%81%8A%E3%81%B8%E3%82%93%E3%82%8D%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3)
+
+[7. おへんろコインのサイドチェーン構想](https://github.com/henro-org/ohenrochain/wiki/7.-%E3%81%8A%E3%81%B8%E3%82%93%E3%82%8D%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%89%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E6%A7%8B%E6%83%B3)
